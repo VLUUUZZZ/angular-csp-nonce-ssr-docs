@@ -51,9 +51,8 @@ improvement, not a newly discovered vulnerability.
 
 ## Remaining steps
 
-- Run the Angular documentation build (`adev`), which has not been run.
-- Sign the Google Contributor License Agreement.
-- Open the pull request and get the wording reviewed by the Angular maintainers.
+- Confirm that the Angular documentation build (`adev`) passes in CI. It has not been run locally.
+- Get [#72671](https://github.com/angular/angular/pull/72671) reviewed and merged by the Angular maintainers.
 - After merge, wait at least one month without revert before submitting to Google Patch Rewards. Google decides whether the
   patch qualifies and the reward amount; no payout is guaranteed.
 

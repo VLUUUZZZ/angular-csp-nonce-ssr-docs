@@ -4,7 +4,7 @@ A small documentation change for [`angular/angular`](https://github.com/angular/
 [security guide](https://angular.dev/best-practices/security#content-security-policy) explaining that applications using
 server-side rendering should set the CSP nonce with the `ngCspNonce` attribute, not with the `CSP_NONCE` token alone.
 
-Status: not submitted yet. Tracks [angular/angular#66540](https://github.com/angular/angular/issues/66540).
+Status: submitted as [angular/angular#72671](https://github.com/angular/angular/pull/72671), awaiting review. Tracks [angular/angular#66540](https://github.com/angular/angular/issues/66540).
 
 ## Contents
 
